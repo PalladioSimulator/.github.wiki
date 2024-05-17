@@ -1,0 +1,1 @@
+The Palladio Component Model (PCM) is licensed under the Eclipse Public License (EPL), Version 1.0.
