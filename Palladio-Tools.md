@@ -12,7 +12,7 @@ The open source development of the Palladio tooling is supported by the followin
 * JProfiler 
 * Atlassian
 
-[Download](https://www.palladio-simulator.com/tools/download/)
+Palladio can be installed by following the instruction in the [installation guide](https://github.com/PalladioSimulator/.github/wiki/Download-&-Installation).
 
 ## Palladio Features
 
