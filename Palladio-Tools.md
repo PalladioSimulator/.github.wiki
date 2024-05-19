@@ -59,4 +59,4 @@ Palladio is easily extendable. A selection of readily available extensions:
 
 * [PerOpteryx](https://www.palladio-simulator.com/tools/peropteryx/) is automated design space exploration and model optimisation for Palladio models. Based on given input Palladio models, a description of the design space (e.g. maximum allowed costs and servers), the input Model is optimised.
 
-Further extension are [currently under development](https://www.palladio-simulator.com/science).
+Further extension are currently under development.
