@@ -37,7 +37,8 @@ Composite components are defined in the repository (like all other components). 
 
 <details>
   <summary><strong>Is there a way to perform reverse engineering activities in order to get Palladio models from code?</strong></summary>
-  Yes. The [Q-ImPrESS](http://www.q-impress.eu/) toolchain offers reverse engineering tools. Reverse engineering tools comprise [SISSy](http://sissy.sourceforge.net/), [SoMoX](http://www.somox.org/), and GAST2SEFF. These tools are able to reconstruct components and component behaviour from source code.
+
+Yes. The [Q-ImPrESS](http://www.q-impress.eu/) toolchain offers reverse engineering tools. Reverse engineering tools comprise [SISSy](http://sissy.sourceforge.net/), [SoMoX](http://www.somox.org/), and GAST2SEFF. These tools are able to reconstruct components and component behaviour from source code.
 
   Install the [Q-ImPrESS toolchain](http://www.q-impress.eu/wordpress/software/) in order to use reverse engineering.
 </details>
