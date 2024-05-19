@@ -82,22 +82,3 @@ Some older or rarely used parts are available in the legacy SVN repository:
 
 For detailed information on the source code structure and development instructions, refer to the Palladio developer wiki.
 
-# What's New / Release Notes
-
-- **Updated Eclipse environment** to 2023-03
-- **Migrated to Java 17**
-- **Added support for ARM (AArch64) processors** for Linux and Mac
-- Several other small fixes and usability improvements
-- (Internal) Switch to GitHub Actions-based CI/CD pipeline
-
-# Palladio Bench 5.2 Product Builds (Recommended)
-
-Eclipse 2023-03 based All-In-One products to run Palladio and its core features out of the box are provided under the Palladio Bench download site. Just download the appropriate ZIP file for your system, extract, and run it like you would a normal Eclipse installation. In case you need additional Palladio features, you can use the preconfigured "Install new software..." dialog with the Palladio Bench Update site selected.
-
-## Installation Instructions, Linux Installation, and Other Download Options
-
-For further installation instructions, including Linux installation and other download options such as an Eclipse update site, refer to [PCM Installation](https://palladio-simulator.com/installation). For other revisions, see [PCM Revisions](https://palladio-simulator.com/revisions).
-
-## Examples
-
-Palladio comes with a Palladio Project Wizard providing templates for models to start with. Use `New Project -> Palladio Project (Sirius)`, enter a project name, and pick one of the provided example template projects.
