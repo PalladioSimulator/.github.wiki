@@ -7,7 +7,7 @@
 * Before doing any batch changes using [Scripts](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Build_Tools#Scripts), the [branch protection](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Build_Tools#Disableing_Branch_Proctection_for_Administrators) needs to be adjusted.
 * All projects are ready to be released
 * If meta model has been changed, increment version in namespace URI and update version in all projects
-* All bundle and feature versions have been updated to the new version -> [Link](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Upgrade_of_Eclipse_Version#Update_feature_and_bundle_versions_to_new_Palladio_release_version)
+* All bundle and feature versions have been updated to the new version
 * The version information in the [PCM UI](https://github.com/PalladioSimulator/Palladio-Core-PCM/tree/master/bundles/org.palladiosimulator.pcm.ui) bundle has been updated
 * Version in splash screen
 * Version in about text of PalladioProduct extension
