@@ -54,20 +54,6 @@ xattr -rd com.apple.quarantine Eclipse.app
 
 Palladio requires a fully installed OCL engine for model evaluation. During the installation from the update site, select all packages under the OCL category to resolve OCL errors.
 
-# First Steps with Palladio
-
-## Running Your First Simulation
-
-After installing Palladio-Bench, you can watch screencasts available on the Palladio website to help you run your first simulation. These tutorials are designed to get you started quickly and effectively.
-
-## Using Example Projects
-
-Palladio includes a Project Wizard with templates for creating new projects:
-
-1. Go to `File` > `New` > `Project...`.
-2. Select `Palladio Project (Sirius)`.
-3. Enter a project name and choose from the provided example templates.
-
 # Source Code Access
 
 Palladio-Bench is open source. You can access the full source code on GitHub:
