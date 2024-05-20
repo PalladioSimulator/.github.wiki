@@ -1,0 +1,1 @@
+Current status: ![badge](https://github.com/PalladioSimulator/Palladio-Build-Nightly/actions/workflows/nightly.yml/badge.svg)
