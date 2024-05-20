@@ -8,7 +8,7 @@
 
 ### Step 1: Download the Latest Version
 
-- Visit the [Palladio-Bench download site](https://palladio-simulator.com/download) and download the latest release version 5.2.0.
+- Visit the [Palladio-Simualator download site](https://updatesite.palladio-simulator.com/palladio-bench-product/releases/5.2.0/) and download the latest release version.
 
 ### Step 2: Unzip the Downloaded File
 
