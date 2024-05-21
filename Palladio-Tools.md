@@ -27,7 +27,7 @@ Analyse the relevant architecture-level design decisions, capture the as-is stat
   * Architectural structure
   * Service specification
   * Hardware resources and deployment
- * [Four quality dimensions](https://www.palladio-simulator.com/tools/quality_dimensions/): Palladio offers analysis of performance, reliability, maintainabiltiy, and costs
+ * [Four quality dimensions](https://github.com/PalladioSimulator/.github/wiki/Quality-Dimensions): Palladio offers analysis of performance, reliability, maintainabiltiy, and costs
 
 ## Model Solvers
 
