@@ -5,10 +5,3 @@ The Palladio Component Model captures the software architecture with respect to 
 Due to a high degree of parameterisation, instances of the Palladio Component Model are largely reusable. If for example the usage profile of a software system changes, only the usage profile model needs to be adapted. All component specifications etc. can be reused. During analyses, Palladio automatically accounts for the impact of the changed usage profile.
 
 We have implemented an integrated modelling environment (called [Palladio-Bench](https://github.com/PalladioSimulator/.github/wiki/Palladio-Tools)) based on the Eclipse Rich Client Plattform. It enables developers to create PCM model instances with graphical editors and conduct [analyses](https://github.com/PalladioSimulator/.github/wiki/Palladio-Usage) (using [analytical techniques and simulation](https://www.palladio-simulator.com/science/palladio_component_model/solvers/)), resulting in for example performance and reliability metrics from the PCM models.
-
-Selected papers:
-
-* [Overview of the Palladio Component Model](https://www.palladio-simulator.com/assets/files/Introduction-Chapter-PCM.pdf) (28 pages, PDF): Palladio introduction paper
-* Technical Report (203 pages, PDF): Description of the PCM meta-model
-* Further literature and documentation is listed on the [Literature and Documentation](https://www.palladio-simulator.com/science/#scientific-literature-and-documentation) page.
-* A [classification of Palladio including the component model, meta-model and analyses](https://www.palladio-simulator.com/science/palladio_component_model/classification/) from a scientific perspective
