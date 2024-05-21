@@ -45,7 +45,7 @@ Analyse the relevant architecture-level design decisions, capture the as-is stat
 
 * …predict / forecast before implementing software or new parts of a software.
 * …find critical bottlenecks.
-* …answer [sizing / scalability / relocation](https://www.palladio-simulator.com/analysis) questions without buying hardware.
+* …answer [sizing / scalability / relocation](https://github.com/PalladioSimulator/.github/wiki/Cost-Prediction-with-Palladio) questions without buying hardware.
 * …estimate results of a change in the usage profile
 * …show the performance impact of extensions to legacy software
 * …play “What if? Games” with your software without implementing any line of code.
