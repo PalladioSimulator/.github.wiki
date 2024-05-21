@@ -40,7 +40,6 @@ Analyse the relevant architecture-level design decisions, capture the as-is stat
   * Simulation (event-based)
   * Analysis
   * PCM Solver (Markovian analysis)
-All [software and editors](https://www.palladio-simulator.com/tools/download) are free!
 
 ## Using Palladio you can …
 
