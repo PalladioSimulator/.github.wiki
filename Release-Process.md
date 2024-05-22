@@ -39,24 +39,7 @@ To create a release, preform the following steps.
 <details>
   <summary>Release new versions of parent POMs</summary><br>
 
-### Release new MDSD-Tools/Maven-Build-Parents version
-1. In [MDSD-Tools Build Parent](https://github.com/MDSD-Tools/Maven-Build-Parents), remove SNAPSHOT from eclipse-parent version <version>0.7.4-SNAPSHOT</version> --> <version>0.7.4</version>
-    1. eclipse/pom.xml
-    1. eclipse/product/pom.xml
-    1. eclipse/updatesite/pom.xml
-    1. eclipse/updatesite-notp/pom.xml
-1. Create temporary branch, commit changes, push branch to GitHub
-1. Use the existing GitHub Action Release to Sonatype to fully release the new version on [Sonatype](http://oss.sonatype.org/)
-1. For all files in 1. increment version number and add SNAPSHOT (<version>0.7.4</version> --> <version>0.7.5-SNAPSHOT</version>)
-1. Undo 2.
-1. Commit to branch, push to GitHub, create pull request an let approve
-
-### Release new PalladioSimulator/Palladio-Build-MavenParent version
-1. In [PalladioSimulator Build Parent](https://github.com/PalladioSimulator/Palladio-Build-MavenParent), remove Remove SNAPSHOT from pom and parent version <version>0.7.4-SNAPSHOT</version> -> <version>0.7.4</version> and <parent> ... <version>0.7.4-SNAPSHOT</version> ... </parent> -> <parent> ... <version>0.7.4</version> ... </parent>
-    1. product/pom.xml
-    1. updatesite-notp/pom.xml
-    1. updatesite/pom.xml
-1. Follow 2. to 6. of [Maven-Build-Parents](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Maven-based_Build#Release_new_MDSD-Tools.2FMaven-Build-Parents_version)
+Read [here](https://github.com/PalladioSimulator/.github/wiki/Maven%E2%80%90based-Build#release-new-versions-of-maven-build-parent-poms) how to release new versions of parent POMs.
 </details>
 
 <details>
