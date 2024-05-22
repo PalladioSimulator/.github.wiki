@@ -39,12 +39,8 @@ TODO: Describe adding a dependency to ThirdPartyWrapper
 ## PCM Addon
 PCM addons extend the PCM core or extend another existing addon. In order to improve usability, all addons should be integrated in the Palladio build process and should be shipped on the Palladio update site. This means that the addon has to provide at least one feature that can be installed. The addon typically uses existing PCM features to provide its functionality.
 
-You have to follow the steps described in [Creating a new Addon or Support Project](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Contributing_Code_To_Palladio#Creating_a_new_Addon_or_Support_Project) to integrate the addon in the build process.
-
 ## Supporting Projects
 Supporting projects do not depend on PCM features but are used by PCM. This means that they can be used in other projects as well. Even if such projects could be maintained in other contexts, we suggest treating them like PCM addons to ensure compatibility with recent PCM releases.
-
-You have to follow the steps described in [Creating a new Addon or Support Project](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Contributing_Code_To_Palladio#Creating_a_new_Addon_or_Support_Project) to integrate the project in the build process.
 
 ## Code Improvements
 Improvements fix bugs or introduce new features to existing PCM components. Integrating these changes does not require adjusting the build process but just contributing the code to the corresponding repository. Please refer to the description in [Code Contributions](#code-contributions).
