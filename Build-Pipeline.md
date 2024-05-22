@@ -42,7 +42,7 @@ Our Jenkins pipeline includes the following stages:
 Check out the [documentation](https://www.jenkins.io/doc/pipeline/tour/hello-world/).
 
 ## MDSDTools-MPL
-The project is a fork of the [MPL repo](https://github.com/griddynamics/mpl/).
+The project is a fork of the [MPL repository](https://github.com/griddynamics/mpl/).
 
 ## Palladio-Build-JenkinsPipeline
 * specialization of MDSDTools pipeline
