@@ -10,6 +10,7 @@
 * [[Download & Installation]]
 * [[Getting started]]
 * [[Palladio Usage]]
+* [[Sirius Editor Usage]]
 
 # Developer Information
 * [[Contributing Code to Palladio]]
