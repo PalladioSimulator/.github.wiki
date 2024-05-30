@@ -17,7 +17,6 @@
 * [[Release Process]]
 * [[Infrastructure Operation]]
 * [[Build Pipeline]]
-* [[Github Repository Organization]]
 * [[Palladio Jira]]
 * [[Github Repository Organization]]
 * [[Maven-based Build]]
