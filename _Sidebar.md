@@ -14,10 +14,10 @@
 
 # Developer Information
 * [[Contributing Code to Palladio]]
+* [[Github Repository Organization]]
+* [[Build Pipeline]]
+## Nice to know
 * [[Release Process]]
 * [[Infrastructure Operation]]
-* [[Build Pipeline]]
-* [[Palladio Jira]]
-* [[Github Repository Organization]]
 * [[Maven-based Build]]
 * [[Nightly Build]]
