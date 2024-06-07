@@ -4,7 +4,7 @@ Using the Palladio-Bench, you model PCM instances, simulate models, view simulat
 
 The best way for getting started with the Palladio-Bench is looking through the screencasts and tutorials provided on this page.
 
-Did you know? Palladio is an official [Sourceforge project](http://palladio.sourceforge.net/).
+Did you know? Palladio is one of the top 4 [Helmholtz Software](https://helmholtz.software/software/palladio) projects.
 
 ## Development Tools
 
