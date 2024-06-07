@@ -21,4 +21,3 @@
 * [[Github Repository Organization]]
 * [[Maven-based Build]]
 * [[Nightly Build]]
-* [[List of all public repositories]]
