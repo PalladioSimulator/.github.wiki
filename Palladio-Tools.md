@@ -1,6 +1,6 @@
 We have implemented an integrated modelling environment (called Palladio-Bench) based on the Eclipse IDE. It enables developers to create Palladio Component Model (PCM) instances with graphical editors and derive performance, reliability, maintainabilty, and cost metrics from the models using analytical techniques and simulation. The Palladio Component Model (PCM) is implemented using the Eclipse Modeling Framework ([EMF](http://www.eclipse.org/modeling/emf/)).
 
-Using the Palladio-Bench, you model PCM instances, simulate models, view simulation results, and derive software design optimisations. See our [screenshots](https://www.palladio-simulator.com/tools/screenshots) for impressions.
+Using the Palladio-Bench, you model PCM instances, simulate models, view simulation results, and derive software design optimisations.
 
 The best way for getting started with the Palladio-Bench is looking through the screencasts and tutorials provided on this page.
 
