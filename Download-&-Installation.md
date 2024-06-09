@@ -6,20 +6,15 @@
 
 ## Downloading Palladio-Bench
 
-### Step 1: Download the Latest Version
-
-- Visit the [Palladio-Simualator download site](https://updatesite.palladio-simulator.com/palladio-bench-product/releases/5.2.0/) and download the latest release version.
-
-### Step 2: Unzip the Downloaded File
-
-- **Important**: Do not use the built-in ZIP functionality of Windows OS, as it may cause issues with Eclipse ZIP files. Use 7-Zip or other alternatives.
+Visit the [Palladio download site](https://updatesite.palladio-simulator.com/palladio-bench-product/) and download the latest version. You can choose to download the [latest release](https://updatesite.palladio-simulator.com/palladio-bench-product/releases/latest/) or the latest version of the [nightly build](https://updatesite.palladio-simulator.com/palladio-bench-product/nightly/). Keep in mind, that the nightly build might be unstable. You can find its current status on this [wiki page](https://github.com/PalladioSimulator/.github/wiki/Nightly-Build).
 
 ## Installation Steps
 
 ### Step 1: Extract the ZIP File
+> [!WARNING]
+> Do not use the built-in ZIP functionality of Windows OS, as it may cause issues with Eclipse ZIP files. Use 7-Zip or other alternatives.
 
-1. Use 7-Zip or an alternative unzip tool to extract the downloaded ZIP file.
-2. Extract the contents to a desired directory.
+Unzip and extract the downloaded ZIP file to the desired directory.
 
 ### Step 2: Running Palladio-Bench
 
