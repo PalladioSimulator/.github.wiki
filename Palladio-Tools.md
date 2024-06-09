@@ -54,8 +54,8 @@ Analyse the relevant architecture-level design decisions, capture the as-is stat
 
 Palladio is easily extendable. A selection of readily available extensions:
 
-* [SoMoX](https://www.palladio-simulator.com/tools/somox/) - the SOftware MOdel eXtractor is a reverse engineering approach for Palladio models. Palladio models are created from C, C++, Java, and Delphi source code.
-
-* [PerOpteryx](https://www.palladio-simulator.com/tools/peropteryx/) is automated design space exploration and model optimisation for Palladio models. Based on given input Palladio models, a description of the design space (e.g. maximum allowed costs and servers), the input Model is optimised.
+* [SimuLizar](https://github.com/PalladioSimulator/Palladio-Analyzer-SimuLizar) is a Palladio plug-in for analyzing self-adaptive systems, such as cloud computing systems, at design-time.
+* [PerOpteryx](https://github.com/PalladioSimulator/Palladio-Addons-PerOpteryx) is automated design space exploration and model optimisation for Palladio models. Based on given input Palladio models, a description of the design space (e.g. maximum allowed costs and servers), the input Model is optimised.
+* [ProtoCom](https://github.com/PalladioSimulator/Palladio-Analyzer-ProtoCom/blob/master/README.md) is a model-driven approach to generate performance prototypes and code stubs from PCM instances. Such performance prototypes mimic demands to different types of hardware resources to evaluate their performance in a realistic environment.
 
 Further extension are currently under development.
