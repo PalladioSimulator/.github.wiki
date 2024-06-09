@@ -22,7 +22,7 @@ Analyse the relevant architecture-level design decisions, capture the as-is stat
 
 ## Architecture Modelling
 
-* High-Quality and convenient [editors](https://www.palladio-simulator.com/tools/screenshots/) and graphical editing of all architectural elements
+* High-Quality and convenient editors and graphical editing of all architectural elements
   * Component types, interfaces
   * Architectural structure
   * Service specification
