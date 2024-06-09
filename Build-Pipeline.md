@@ -27,7 +27,7 @@ on: [push, pull_request, workflow_dispatch]
 
 jobs:
   <name of your repository>:
-    uses: PalladioSimulator/Palladio-Build-ActionsPipeline/.github/workflows/build.yml@v3.4
+    uses: PalladioSimulator/Palladio-Build-ActionsPipeline/.github/workflows/build.yml@<latest version>
     with:
       use-display-output: true
       no-caching: true
