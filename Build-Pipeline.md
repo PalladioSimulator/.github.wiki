@@ -18,3 +18,25 @@ The ActionsPipeline calls the ActionsPipeline-Deployment action to deploy the cr
     * Deploy to Updatesite: Calls Palladio-Build-ActionsPipeline-Deployment. This uses SCP and SFTP to deploy the files to the server.
     * Post and Cleanup Stages
 
+## How to integrate your project
+To build your project using the GitHub actions pipeline, you need to add the following `.yml` file to the `.github/workflows/build.yml` directory in your project:
+```
+name: Build Pipeline
+
+on: [push, pull_request, workflow_dispatch]
+
+jobs:
+  <name of your repository>:
+    uses: PalladioSimulator/Palladio-Build-ActionsPipeline/.github/workflows/build.yml@v3.4
+    with:
+      use-display-output: true
+      no-caching: true
+      deploy-updatesite: 'releng/org.palladiosimulator.protocom.updatesite/target/repository'
+    secrets:
+      SERVER_SSH_KEY: ${{ secrets.DEPLOYMENT_SERVER_SSH_KEY }}
+      REMOTE_HOST: ${{ secrets.DEPLOYMENT_REMOTE_HOST }}
+      REMOTE_PORT: ${{ secrets.DEPLOYMENT_REMOTE_PORT }}
+      REMOTE_USER: ${{ secrets.DEPLOYMENT_REMOTE_USER }}
+      REMOTE_TARGET: ${{ secrets.DEPLOYMENT_REMOTE_TARGET }}
+```
+
