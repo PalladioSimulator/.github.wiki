@@ -1,7 +1,8 @@
 The development of Palladio started with the Palladio Component Model (PCM) in 2003 at the University of Oldenburg, and is nowadays continued at the [Software Design and Quality Group](http://sdq.ipd.kit.edu/) at the [Karlsruhe Institute of Technology (KIT)](https://www.kit.edu/english/), the Software Engineering Group at the Research Center for Information Technology ([Forschungszentrum Informatik, FZI](http://www.fzi.de/en)) both headed by Professor [Ralf Reussner](https://dsis.kastel.kit.edu/staff_ralf_reussner.php), and [Paderborn University](http://www.uni-paderborn.de/). Palladio is named after the Italian renaissance architect [Andrea Palladio](http://en.wikipedia.org/wiki/Andrea_Palladio) (1508-1580).
 
 ## Since 2010
-The group of Steffen Becker at Paderborn University became a further contributor of Palladio. The [Symposium on Software Performance](Symposium on Software Performance) (previously "Palladio Days") was conducted for the first time in November 2010 as a user and developer meeting. Further external developers and users were invited to join the [Palladio community](https://www.palladio-simulator.com/about/community/).
+
+The group of Steffen Becker at Paderborn University became a further contributor of Palladio. The [Symposium on Software Performance](https://www.performance-symposium.org) (previously "Palladio Days") was conducted for the first time in November 2010 as a user and developer meeting. Further external developers and users were invited to join the [Palladio community](https://www.palladio-simulator.com/about/community/).
 
 ## Late 2006
 
