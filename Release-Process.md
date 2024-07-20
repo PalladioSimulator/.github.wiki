@@ -3,7 +3,7 @@
   <summary>Before creating a release, ensure that all prerequisites are satisfied.</summary>
 <br>
 
-* Checkout all repositories ([Link](https://sdq.kastel.kit.edu/wiki/PCM_Development/Getting_Started#Working_with_Source_Code_Only))
+* Checkout all repositories
 * Before doing any batch changes using [Scripts](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Build_Tools#Scripts), the [branch protection](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Build_Tools#Disableing_Branch_Proctection_for_Administrators) needs to be adjusted.
 * All projects are ready to be released
 * If meta model has been changed, increment version in namespace URI and update version in all projects
