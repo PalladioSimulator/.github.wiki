@@ -1,4 +1,4 @@
-The following listing helps to classify the [Palladio Component Model (PCM)](https://github.com/PalladioSimulator/.github/wiki/Paladio-Component-Model) which is underlying the Palladio approach. In case you are preparing a taxonomy or try to identify whether specific features are supported by the PCM, this page assists your work.
+The following listing helps to classify the [Palladio Component Model (PCM)](https://github.com/PalladioSimulator/.github/wiki/Palladio-Component-Model) which is underlying the Palladio approach. In case you are preparing a taxonomy or try to identify whether specific features are supported by the PCM, this page assists your work.
 
 * Supported quality dimensions
     * Performance
