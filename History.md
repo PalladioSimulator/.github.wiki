@@ -15,5 +15,3 @@ In 2006, the former Universität Karlsruhe (TH), nowadays known as Karlsruhe Ins
 ## Priming: 2003
 
 The “DFG Palladio Research Project” was the initial project which started the development of Palladio. Back in 2003, the project head Ralf Reussner together with Steffen Becker and Victoria Firus developed the first ideas for Palladio at the University of Oldenburg. The initial Palladio project lastet from 2003 to 2008 and was funded with approximately 1,000,000 EUR by DFG (Deutsche Forschungsgemeinschaft - German Research Council) as part of the “Aktionsplan Informatik”.
-
-## Logo Origin - TODO
