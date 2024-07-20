@@ -19,7 +19,7 @@ The two basic option to work with Palladio code as follows:
 # Working with Source Code Only
 As an alternative to installing the PCM and some source code (as described in the previous section), you might want to omit the PCM installation and check out the whole source code instead. This is useful if you want to avoid any incompatibilities between installed and checked out PCM plugins, or if you want a full overview over all source code affected by your change. However, you have to also install all dependencies. Proceed as follows:
 
-1. Install a supported Eclipse (see [PCM_Installation#PCM_Nightly](https://sdq.kastel.kit.edu/wiki/PCM_Installation#PCM_Nightly) for required version)
+1. Install a supported Eclipse (see [installation guide](https://github.com/PalladioSimulator/.github/wiki/Download-%26-Installation) for required version)
 1. Install required Eclipse features:
     1. Install everything from a non-Palladio repository that is mentioned in our [aggregated update site](https://github.com/PalladioSimulator/Palladio-Build-UpdateSite/blob/master/palladiosimulator.aggr)
     1. TODO: Clarify instructions
