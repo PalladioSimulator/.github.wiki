@@ -7,7 +7,7 @@ If you are doing a greenfield project, the simplest way is to adhere to the foll
     * A rule of thumb is that there is a separate repository for every project that has/will have an update site.
 1. Add the mandatory [Default Content Artifacts](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Github_Repository_Organization#Default_Content).
 1. If code artifacts exist: Sort your Eclipse artifacts into the corresponding folders (see [Folder Structure](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Github_Repository_Organization#Folder_Structure)).
-1. [Setup the Maven Build](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Setup_Maven_Build) by defining the target platform and the update site in the releng folder.
+1. Setup the Maven Build by defining the target platform and the update site in the releng folder.
     * Please note that the build infrastructure already provides a target platform including the recent modeling tools dependencies of Eclipse as well as our branding and license plugins.
     * Ensure that you either only use release repositories of Palladio or include both release and nightly dependencies using the filter keyword (you can have a look at [examples](https://github.com/PalladioSimulator/Palladio-Analyzer-SimuLizar/blob/master/releng/org.palladiosimulator.simulizar.targetplatform/tp.target) on how to do this).
     * Refer to our licensing feature and our branding plugin in all your Eclipse features (see [examples](https://github.com/PalladioSimulator/Palladio-Analyzer-SimuLizar/blob/master/features/org.palladiosimulator.simulizar.monitorrepository.map.feature/feature.xml) of existing projects).
