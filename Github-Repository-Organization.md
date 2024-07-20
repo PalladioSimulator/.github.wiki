@@ -97,4 +97,4 @@ It is important to directly enable branch protection for administrators after ch
 ### Creating new Branch Protection Rules
 In case new branch protection rules need to be created for all repositories, the same script from above can be used. Using the GraphQLquery language, branch protection rules can be created, even for branches that do not already exist.
 
-However, changing branch protection rules with GraphQL, using a script is not straightforward. When changes to rules need to be made, use the old API, which is also used for [disabling branch protection for administrators](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Build_Tools#Disableing_Branch_Proctection_for_Administrators).
+However, changing branch protection rules with GraphQL, using a script is not straightforward. When changes to rules need to be made, use the old API, which is also used for disabling branch protection for administrators.
