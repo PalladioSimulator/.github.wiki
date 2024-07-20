@@ -15,7 +15,7 @@ Currently, the new Sirius editors for the PCM are only contained in the nightly 
 ![Update_site_sirius_pcm_editors](https://github.com/PalladioSimulator/.github/assets/58919977/64b7987a-d464-4912-beb7-470ce8294606)
 
 # Issue Tracker
-If you encounter bugs or have improvement suggestions, please report them through our [issue tracker](https://sdqbuild.ipd.kit.edu/jira/secure/IssueNavigator.jspa?jqlQuery=project+%3D+EDITORS+AND+component+%3D+Sirius).
+If you encounter bugs or have improvement suggestions, please report them through the GitHub issue tracker.
 
 # Currently known issues
 **MINOR: Project creation using a template (not an editor problem)**
