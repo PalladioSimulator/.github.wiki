@@ -10,7 +10,7 @@ The new editors have several benefits compared to the old GMF-based ones:
 * Graphical modeling of ResourceRoles in the Repository diagram
 
 # Installation
-Currently, the new Sirius editors for the PCM are only contained in the nightly build. They can be installed either trough the [update site](https://github.com/PalladioSimulator/.github/wiki/Nightly-Build) or by downloading the [nightly build drop](https://sdq.kastel.kit.edu/wiki/PCM_Installation#Install_PCM_Drop_.28Bundled_with_Eclipse.29).
+Currently, the new Sirius editors for the PCM are only contained in the nightly build. They can be installed either trough the update site or by downloading the nightly build drop (see [installation guide](https://github.com/PalladioSimulator/.github/wiki/Download-%26-Installation) for further information).
 
 ![Update_site_sirius_pcm_editors](https://github.com/PalladioSimulator/.github/assets/58919977/64b7987a-d464-4912-beb7-470ce8294606)
 
