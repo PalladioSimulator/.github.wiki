@@ -33,7 +33,7 @@ Analyse the relevant architecture-level design decisions, capture the as-is stat
 
 * 1-click-solving of models
 * Palladio features a simulation. Get forecasts faster than by “trying”.
-* Our [solvers](https://sdqweb.ipd.kit.edu/wiki/Palladio_Solvers_and_Simulation) support analytical solution
+* Our solvers support analytical solution
   * Find important Qos (Quality of Service) behaviour jumps for your application.
   * Find critical contention levels – when will your hardware be in an overload situation.
 * Large variety of solvers
