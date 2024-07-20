@@ -4,7 +4,7 @@
 <br>
 
 * Checkout all repositories
-* Before doing any batch changes using [Scripts](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Build_Tools#Scripts), the [branch protection](https://sdq.kastel.kit.edu/wiki/PCM_Development/Build_Infrastructure/Build_Tools#Disableing_Branch_Proctection_for_Administrators) needs to be adjusted.
+* Before doing any batch changes using scripts, the [branch protection](https://github.com/PalladioSimulator/.github/wiki/Github-Repository-Organization#branch-protection) needs to be adjusted.
 * All projects are ready to be released
 * If meta model has been changed, increment version in namespace URI and update version in all projects
 * All bundle and feature versions have been updated to the new version
