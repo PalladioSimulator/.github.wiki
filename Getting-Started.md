@@ -3,7 +3,7 @@ This article gives initial information of how to change the PCM Bench implementa
 The two basic option to work with Palladio code as follows:
 
 # Working with a PCM Installation
-1. Install the PCM Nightly as described at [PCM_Installation#PCM_Nightly](https://sdq.kastel.kit.edu/wiki/PCM_Installation#PCM_Nightly)
+1. Install the PCM Nightly as described in the [installation guide](https://github.com/PalladioSimulator/.github/wiki/Download-%26-Installation)
     * the installation instructions are sufficient
     * for development purposes, it is useful to also install the Developer Resources from the update site
 1. Check out projects from Github and import them in Eclipse (only import projects you want to change)
