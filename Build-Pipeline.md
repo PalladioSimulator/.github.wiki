@@ -19,7 +19,10 @@ The ActionsPipeline calls the ActionsPipeline-Deployment action to deploy the cr
     * Post and Cleanup Stages
 
 ## How to integrate your project
-To build your project using the GitHub actions pipeline, you need to add the following `.yml` file to the `.github/workflows/build.yml` directory in your project:
+Our nightly contains an auto-update script that scans the organization for repositories once a week.
+If you want to integrate your project into our nightly build process, your repository should build without errors using `mvn clean verify` and include the GitHub actions script named _build.yml_ described below.
+
+To include your project in our nightly build process using our GitHub actions pipeline and deploy it to our update site, you need to add the following `.yml` file to the `.github/workflows/build.yml` directory in your project:
 ```
 name: Build Pipeline
 
