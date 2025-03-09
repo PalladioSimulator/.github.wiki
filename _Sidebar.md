@@ -18,6 +18,7 @@
 * [[Build Pipeline]]
 ## Nice to know
 * [[Release Process]]
+* [[Palladio Release script example]]
 * [[Infrastructure Operation]]
 * [[Maven-based Build]]
 * [[Nightly Build]]
