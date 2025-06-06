@@ -24,14 +24,6 @@ Requirements:
 
 The JavaDoc plugin is a fork of the [tycho-document-bundle-plugin](https://www.eclipse.org/tycho/sitedocs/tycho-extras/tycho-document-bundle-plugin/plugin-info.html). The introduced difference is that the plugin also considers the source folders of all projects, on which the current project depends. By adding the plugin to the lifecycle of the updatesite project, JavaDoc for all code shipped via the updatesite is generated. For a full documentation, please refer to the [Github repository](https://github.com/PalladioSimulator/Palladio-Build-MavenJavaDocPlugin).
 
-## Tycho Versions Plugin
-The source code is available on [Github](https://github.com/PalladioSimulator/Palladio-Build-MavenTychoVersionsPlugin). The plugin is deployed to [maven central](https://search.maven.org/search?q=g:org.palladiosimulator%20a:tycho-versions-plugin).
-
-Requirements:
-
-* Set versions of all bundles regardless of existing version
-The versions plugin is a fork of the [tycho-versions-plugin](https://www.eclipse.org/tycho/sitedocs/tycho-release/tycho-versions-plugin/plugin-info.html). The introduced difference is that the plugin allows setting a new version to artifacts regardless of the currently used version. This is useful to ensure that all artifacts have the same version. For a full documentation, please refer to the [Github repository](https://github.com/PalladioSimulator/Palladio-Build-MavenTychoVersionsPlugin).
-
 # Release New Versions of Maven Build Parent POMs
 1. [Release new version of MDSD-Tools Build Parent](#release-new-mdsd-toolsmaven-build-parents-version)
 1. [Release new version of PalladioSimulator Build Parent](#release-new-palladiosimulatorpalladio-build-mavenparent-version)
