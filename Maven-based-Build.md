@@ -35,6 +35,5 @@ The JavaDoc plugin is a fork of the [tycho-document-bundle-plugin](https://www.e
 1. Use the existing GitHub Action "Release to Sonatype" to fully release the new version on [Sonatype](http://oss.sonatype.org/).
 1. In all files from step 1, increment the `eclipse-parent` version and add the `-SNAPSHOT` suffix to prepare for the next development cycle.  
    For example, update `<version>0.7.4</version>` to `<version>0.7.5-SNAPSHOT</version>`.
-1. Revert the temporary branch created in step 2.
-1. Commit to branch, push to GitHub, create pull request, and have it approved.
+1. Commit to the temporary branch, push to GitHub, create pull request, and have it approved.
 </details>
