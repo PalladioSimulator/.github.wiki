@@ -1,3 +1,9 @@
+> [!WARNING]
+> ### This page is deprecated!
+> The documentation for the Maven-based build has been moved and integrated into the repository README.
+> 
+> Please refer to the **[Palladio-Build-MavenParent README](https://github.com/PalladioSimulator/Palladio-Build-MavenParent#readme)** for the up-to-date documentation.
+
 ![Parent_POMs_Hierarchy](https://github.com/user-attachments/assets/401967a7-a84f-4484-81a1-69903c19e116)
 
 For further detail (e.g., what the POMs cover and differences between them), please refer to the respective repository: [Palladio Build Parent POMs](https://github.com/PalladioSimulator/Palladio-Build-MavenParent)
