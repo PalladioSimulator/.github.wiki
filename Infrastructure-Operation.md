@@ -7,27 +7,23 @@ The infrastructure providing the means to do continuous integration (CI) and con
 * All repositories from the MDSD-Tools organization are built using GitHub-hosted runners.
 ## Self-Hosted GitHub Runner
 * Hosted on bwCloud
-* 4 VMs running the GitHub Actions Service
+* 2 VMs running the GitHub Actions Service
 * Run a minimal graphical user interface (required for tycho-surefire UI tests)
-* Run Maven 3.8.7 and Java 17
+* Run Maven 3.9.X and Java 21
 ### Set up
 1. Create VM in bwCloud
-    * Ubuntu 22.04
-    * M1.large
-    * 60 gb Disk (hard coupled with the vm)
-1. Run [script](https://svnserver.informatik.kit.edu/i43/svn/code/Build/GitHubActionRunner/init_github_runner.sh) to install all necessary dependencies
-1. Install [Maven 3.8.7](https://tecadmin.net/how-to-install-apache-maven-on-ubuntu-22-04/)
-1. Install [Java 17](https://tecadmin.net/how-to-install-java-on-ubuntu-22-04/)
-1. Start docker
-    * `sudo usermod -aG docker $USER`
-    * `newgrp docker`
-1. Restart VM
-1. In the GitHub Organization:
+    * Ubuntu 24.04
+    * p1.small
+    * 20 gb Disk (hard coupled with the vm)
+2. Run [script](https://svnserver.informatik.kit.edu/i43/svn/code/Build/GitHubActionRunner/init_github_runner.sh) to install all necessary dependencies
+3. Restart VM
+4. In the GitHub Organization:
     * Go to 'Settings' -> 'Actions' -> 'Runner'
     * Click 'New runner'
     * Follow directions
-1. To start the runner as a service, run:
+5. To start the runner as a service, run:
 ```
 sudo ./svc.sh install
 sudo ./svc.sh start
 ```
+or follow the instructions in the github documentation.
